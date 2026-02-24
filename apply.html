@@ -1,123 +1,185 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Application Form - Software Engineer</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f4f4f4;
-        }
-        header {
-            background-color: #004C8C;
-            color: white;
-            padding: 10px 0;
-            text-align: center;
-        }
-        section {
-            padding: 20px;
-            background-color: white;
-            margin: 10px;
-            border-radius: 5px;
-        }
-        h1, h2 {
-            color: #333;
-        }
-        input, select {
-            width: 100%;
-            padding: 10px;
-            margin: 5px 0 15px 0;
-            border-radius: 5px;
-            border: 1px solid #ccc;
-        }
-        button {
-            padding: 10px 20px;
-            background-color: #004C8C;
-            color: white;
-            border: none;
-            cursor: pointer;
-            border-radius: 5px;
-        }
-        footer {
-            background-color: #333;
-            color: white;
-            padding: 10px 0;
-            text-align: center;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apply - TAPN Careers</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: #f5f7fa;
+      color: #1f2937;
+    }
+
+    nav {
+      background: white;
+      padding: 16px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 20px;
+      color: #004C8C;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #004C8C, #0073e6);
+      color: white;
+      padding: 60px 40px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .container {
+      max-width: 700px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    .form-card {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: #004C8C;
+    }
+
+    label {
+      font-weight: 600;
+      margin-top: 15px;
+      display: block;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      margin-top: 5px;
+      border-radius: 8px;
+      border: 1px solid #d1d5db;
+      margin-bottom: 10px;
+    }
+
+    input:focus {
+      outline: none;
+      border-color: #0073e6;
+    }
+
+    .submit-btn {
+      margin-top: 15px;
+      padding: 12px 24px;
+      background: #0073e6;
+      border: none;
+      color: white;
+      font-weight: 600;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.2s;
+      width: 100%;
+    }
+
+    .submit-btn:hover {
+      background: #005bb5;
+    }
+
+    footer {
+      background: #111827;
+      color: white;
+      padding: 30px;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    footer p {
+      margin: 5px 0;
+      opacity: 0.8;
+    }
+  </style>
 </head>
 <body>
 
-    <!-- Header Section -->
-    <header>
-        <h1>Software Engineer Application</h1>
-    </header>
+<nav>
+  <div class="logo">Google Careers</div>
+</nav>
 
-    <!-- Application Form Section -->
-    <section>
-        <h2>Apply for the Software Engineer Position</h2>
-        <form id="application-form">
-            <!-- University Name -->
-            <label for="university">University Name:</label>
-            <input type="text" id="university" name="university" required>
+<section class="hero">
+  <h1>Apply for Software Engineer Intern</h1>
+</section>
 
-            <!-- Graduation Year -->
-            <label for="graduation_year">Year of Graduation:</label>
-            <input type="number" id="graduation_year" name="graduation_year" required>
+<div class="container">
+  <div class="form-card">
+    <h2>Your Information</h2>
 
-            <!-- Major -->
-            <label for="major">Major:</label>
-            <input type="text" id="major" name="major" required>
+    <form id="application-form">
+      <label>University Name</label>
+      <input type="text" name="university" required>
 
-            <!-- GPA -->
-            <label for="gpa">GPA:</label>
-            <input type="number" id="gpa" name="gpa" step="0.1" min="0" max="4.0" required>
+      <label>Graduation Year</label>
+      <input type="number" name="graduation_year" required>
 
-            <!-- Email -->
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email" required>
+      <label>Major</label>
+      <input type="text" name="major" required>
 
-            <!-- Resume Upload -->
-            <label for="resume">Upload Resume (PDF only):</label>
-            <input type="file" id="resume" name="resume" accept=".pdf" required>
+      <label>GPA</label>
+      <input type="number" name="gpa" step="0.1" min="0" max="4.0" required>
 
-            <button type="submit">Submit Application</button>
-        </form>
-    </section>
+      <label>Email</label>
+      <input type="email" name="email" required>
 
-    <!-- Footer Section -->
-    <footer>
-        <p>If you have any questions, feel free to reach out:</p>
-        <p><strong>Email:</strong> brendanjaesungc@gmail.com</p>
-        <p><strong>Phone:</strong> 949-239-5501</p>
-    </footer>
+      <label>Upload Resume (PDF)</label>
+      <input type="file" name="resume" accept=".pdf" required>
 
-    <script>
-        document.getElementById("application-form").addEventListener("submit", function(event) {
-            event.preventDefault(); // Prevent form from reloading the page
+      <button type="submit" class="submit-btn">Submit Application</button>
+    </form>
+  </div>
+</div>
 
-            // Collect form data
-            var formData = new FormData(this);
-            var university = formData.get("university");
-            var graduation_year = formData.get("graduation_year");
-            var major = formData.get("major");
-            var gpa = formData.get("gpa");
-            var email = formData.get("email");
+<footer>
+  <p>Contact: alison8gu9@gmail.com</p>
+  <p>Phone: 858-204-6994</p>
+</footer>
 
-            // Redirect to response page with form data as URL parameters
-            var responseUrl = "response.html?" +
-                "university=" + encodeURIComponent(university) + "&" +
-                "graduation_year=" + encodeURIComponent(graduation_year) + "&" +
-                "major=" + encodeURIComponent(major) + "&" +
-                "gpa=" + encodeURIComponent(gpa) + "&" +
-                "email=" + encodeURIComponent(email);
+<script>
+  document.getElementById("application-form").addEventListener("submit", function(event) {
+    event.preventDefault();
 
-            window.location.href = responseUrl; // Redirect to response page
-        });
-    </script>
+    var formData = new FormData(this);
+    var university = formData.get("university");
+    var graduation_year = formData.get("graduation_year");
+    var major = formData.get("major");
+    var gpa = formData.get("gpa");
+    var email = formData.get("email");
+
+  var responseUrl = "response.html?" + 
+    "university=" + encodeURIComponent(university) + "&" +
+    "graduation_year=" + encodeURIComponent(graduation_year) + "&" +
+    "major=" + encodeURIComponent(major) + "&" +
+    "gpa=" + encodeURIComponent(gpa) + "&" +
+    "email=" + encodeURIComponent(email);
+
+    window.location.href = responseUrl;
+  });
+</script>
 
 </body>
 </html>

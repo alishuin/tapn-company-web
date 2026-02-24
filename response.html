@@ -1,79 +1,155 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Application Response - Software Engineer</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f4f4f4;
-        }
-        header {
-            background-color: #004C8C;
-            color: white;
-            padding: 10px 0;
-            text-align: center;
-        }
-        section {
-            padding: 20px;
-            background-color: white;
-            margin: 10px;
-            border-radius: 5px;
-        }
-        h1, h2 {
-            color: #333;
-        }
-        footer {
-            background-color: #333;
-            color: white;
-            padding: 10px 0;
-            text-align: center;
-        }
-        .response-container {
-            margin-top: 20px;
-            padding: 20px;
-            background-color: #fff;
-            border-radius: 5px;
-            border: 1px solid #ccc;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Application Submitted - TAPN Careers</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: #f5f7fa;
+      color: #1f2937;
+    }
+
+    nav {
+      background: white;
+      padding: 16px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 20px;
+      color: #004C8C;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #004C8C, #0073e6);
+      color: white;
+      padding: 60px 40px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .container {
+      max-width: 700px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    .response-card {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: #004C8C;
+    }
+
+    .info {
+      margin-bottom: 10px;
+      padding: 10px;
+      border-bottom: 1px solid #e5e7eb;
+    }
+
+    .info strong {
+      display: block;
+      color: #6b7280;
+      font-size: 14px;
+    }
+
+    .info span {
+      font-size: 16px;
+      font-weight: 500;
+    }
+
+    footer {
+      background: #111827;
+      color: white;
+      padding: 30px;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    footer p {
+      margin: 5px 0;
+      opacity: 0.8;
+    }
+  </style>
 </head>
 <body>
 
-    <!-- Header Section -->
-    <header>
-        <h1>Your Application Response</h1>
-    </header>
+<nav>
+  <div class="logo">Google Careers</div>
+</nav>
 
-    <!-- Response Display Section -->
-    <section class="response-container">
-        <h2>Submitted Information:</h2>
-        <p><strong>University Name:</strong> <span id="response-university"></span></p>
-        <p><strong>Graduation Year:</strong> <span id="response-graduation-year"></span></p>
-        <p><strong>Major:</strong> <span id="response-major"></span></p>
-        <p><strong>GPA:</strong> <span id="response-gpa"></span></p>
-        <p><strong>Email:</strong> <span id="response-email"></span></p>
-    </section>
+<section class="hero">
+  <h1>Application Submitted 🎉</h1>
+</section>
 
-    <!-- Footer Section -->
-    <footer>
-        <p>If you have any questions, feel free to reach out:</p>
-        <p><strong>Email:</strong> brendanjaesungc@gmail.com</p>
-        <p><strong>Phone:</strong> 949-239-5501</p>
-    </footer>
+<div class="container">
+  <div class="response-card">
+    <h2>Your Submitted Information</h2>
 
-    <script>
-        // Get parameters from the URL
-        const urlParams = new URLSearchParams(window.location.search);
-        document.getElementById("response-university").textContent = urlParams.get("university");
-        document.getElementById("response-graduation-year").textContent = urlParams.get("graduation_year");
-        document.getElementById("response-major").textContent = urlParams.get("major");
-        document.getElementById("response-gpa").textContent = urlParams.get("gpa");
-        document.getElementById("response-email").textContent = urlParams.get("email");
-    </script>
+    <div class="info">
+      <strong>University</strong>
+      <span id="response-university"></span>
+    </div>
+
+    <div class="info">
+      <strong>Graduation Year</strong>
+      <span id="response-graduation-year"></span>
+    </div>
+
+    <div class="info">
+      <strong>Major</strong>
+      <span id="response-major"></span>
+    </div>
+
+    <div class="info">
+      <strong>GPA</strong>
+      <span id="response-gpa"></span>
+    </div>
+
+    <div class="info">
+      <strong>Email</strong>
+      <span id="response-email"></span>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>Contact: alison8gu9@gmail.com</p>
+  <p>Phone: 858-204-6994</p>
+</footer>
+
+<script>
+  const urlParams = new URLSearchParams(window.location.search);
+  document.getElementById("response-university").textContent = urlParams.get("university");
+  document.getElementById("response-graduation-year").textContent = urlParams.get("graduation_year");
+  document.getElementById("response-major").textContent = urlParams.get("major");
+  document.getElementById("response-gpa").textContent = urlParams.get("gpa");
+  document.getElementById("response-email").textContent = urlParams.get("email");
+</script>
 
 </body>
 </html>

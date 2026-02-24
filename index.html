@@ -1,92 +1,194 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Software Engineer Job Posting</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f4f4f4;
-        }
-        header {
-            background-color: #004C8C;
-            color: white;
-            padding: 10px 0;
-            text-align: center;
-        }
-        section {
-            padding: 20px;
-            background-color: white;
-            margin: 10px;
-            border-radius: 5px;
-        }
-        h1, h2 {
-            color: #333;
-        }
-        ul {
-            list-style-type: none;
-            padding-left: 0;
-        }
-        footer {
-            background-color: #333;
-            color: white;
-            padding: 10px 0;
-            text-align: center;
-        }
-        footer p {
-            margin: 5px 0;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TAPN Careers</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: #f5f7fa;
+      color: #1f2937;
+    }
+
+    nav {
+      background: white;
+      padding: 16px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 20px;
+      color: #004C8C;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #004C8C, #0073e6);
+      color: white;
+      padding: 60px 40px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      opacity: 0.9;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    .job-card {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      margin-bottom: 25px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+      transition: 0.2s ease;
+    }
+
+    .job-card:hover {
+      transform: translateY(-3px);
+    }
+
+    .job-title {
+      font-size: 24px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .location {
+      color: #6b7280;
+      margin-bottom: 20px;
+    }
+
+    h3 {
+      margin-top: 20px;
+      margin-bottom: 10px;
+      color: #004C8C;
+    }
+
+    ul {
+      padding-left: 18px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .apply-btn {
+      margin-top: 25px;
+      padding: 12px 24px;
+      background: #0073e6;
+      border: none;
+      color: white;
+      font-weight: 600;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .apply-btn:hover {
+      background: #005bb5;
+    }
+
+    footer {
+      background: #111827;
+      color: white;
+      padding: 30px;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    footer p {
+      margin: 5px 0;
+      opacity: 0.8;
+    }
+  </style>
 </head>
 <body>
-    <!-- Header Section -->
-    <header>
-        <h1>Software Engineer</h1>
-        <p>Location: New York, NY</p>
-    </header>
 
-    <!-- Job Posting Section -->
-    <section>
-        <h2>Job Summary</h2>
-        <p>We are looking for a motivated Software Engineer to join our growing team. As a software engineer, you'll develop and maintain our core applications and work closely with other teams to solve complex technical problems.</p>
+<nav>
+  <div class="logo">Google Careers</div>
+</nav>
 
-        <h2>Responsibilities</h2>
-        <ul>
-            <li>Develop and maintain software applications.</li>
-            <li>Collaborate with cross-functional teams to design solutions.</li>
-            <li>Debug, test, and optimize code for performance and efficiency.</li>
-            <li>Participate in code reviews and contribute to team best practices.</li>
-        </ul>
+<section class="hero">
+  <h1>Join Our Team</h1>
+  <p>Explore exciting internship opportunities</p>
+</section>
 
-        <h2>Required Qualifications</h2>
-        <ul>
-            <li>Bachelor's degree in Computer Science or related field.</li>
-            <li>2+ years of experience in software development.</li>
-            <li>Proficiency in Python, Java, or C++.</li>
-            <li>Experience with version control (Git).</li>
-        </ul>
+<div class="container">
 
-        <h2>Preferred Qualifications</h2>
-        <ul>
-            <li>Experience with web development frameworks.</li>
-            <li>Knowledge of cloud platforms (AWS, GCP, etc.).</li>
-        </ul>
+  <div class="job-card">
+    <div class="job-title">Software Engineer Intern</div>
+    <div class="location">Los Angeles, CA</div>
 
-        <!-- Apply Now Button with redirect to apply.html -->
-        <a href="apply.html">
-            <button>Apply Now</button>
-        </a>
-    </section>
+    <h3>About Google</h3>
+    <p>We are Google</p>
+    
 
-    <!-- Contact Information Section -->
-    <footer>
-        <h2>Contact Information</h2>
-        <p>If you have any questions, feel free to reach out:</p>
-        <p><strong>Email:</strong> brendanjaesungc@gmail.com</p>
-        <p><strong>Phone:</strong> 949-239-5501</p>
-    </footer>
+    <h3>Job Summary</h3>
+    <p>Work alongside experienced engineers to build real-world applications that impact users globally.</p>
+
+    <h3>Responsibilities</h3>
+    <ul>
+      <li>Develop software that bridges the gap between the hardware running secure face authentication and the Android operating system.</li>
+      <li>Write a concurrent code to stream and process camera frames.</li>
+      <li>Investigate and improve the latency, memory usage and battery impact of our product on resource-constrained hardware.</li>
+      <li>Design and implement scaleable software to enable the next generation of biometric authentication.</li>
+    </ul>
+
+    <h3>Requirements</h3>
+    <ul>
+      <li>Currently pursuing a Bachelor's or Master's in Computer Science or related degree</li>
+      <li>Experience with developing or writing software that interacts with embedded systems, including experience with machine learning and porting reference models to hardware accelerators (e.g., TPUs)</li>
+      <li>Experience in dependency injection and code scalability and in writing testable and scalable C++ code</li>
+      <li>Experience in high-performance systems programming in resource constrained environments and with operating systems and the Linux kernel</li>
+      <li>Familiarity with a security mindset to software development, writing code with an understanding of how attackers may abuse it</li>
+      <li>Passion to work on complex, primarily IC related projects and write code to work with</li>
+    </ul>
+
+    <a href="apply.html">
+      <button class="apply-btn">Apply Now</button>
+    </a>
+  </div>
+
+</div>
+
+<footer>
+    </ul>
+
+    <a href="apply.html">
+      <button class="apply-btn">Apply Now</button>
+    </a>
+  </div>
+
+</div>
+
+<footer>
+  <p>Contact: alison8gu9@gmail.com</p>
+  <p>Phone: 858-204-6994</p>
+</footer>
+
 </body>
 </html>
